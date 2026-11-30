@@ -1,11 +1,10 @@
 <!-- Markdown -->
-## Sup — I'm Aiden Sorabji 👋
+## Hey, I'm Aiden 👋
+I'm a second-year computer science major at the University of Calgary. I love making websites, creating new GUI concepts, and creating projects but not finishing them!
 
-I'm a Python programmer, HTML writer, and Swift programmer based in Canada 🇨🇦.
+Currently, I am learning C/C++ as well as Java, but I have quite a bit of experience in HTML/CSS, Python, and more.
 
-_At the moment, I am trying to learn more about **HTML**, **Swift**, and **Java** in addition to expanding my vast knowledge of **Python**!_
-
-## My Skill Sets 🧑🏽‍💻
+## Skill Sets 🧑🏽‍💻
 ### Python&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/python-icon.png?raw=true" style="height:1em; vertical-align:middle;" alt="Python logo">
 - Have mastered the basics skills of Python, along with gaining an intermediate to advanced skill set within different use cases
 - Able to *dummify*/*simplify* code sets to increase efficiency, along with improving them 
@@ -17,18 +16,12 @@ _At the moment, I am trying to learn more about **HTML**, **Swift**, and **Java*
 - Able to learn fairly easily, and able to *adapt* to new methods
 - Able to *understand* and comment on intermediate code
 
-### Swift&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/swift-icon.png?raw=true" style="height:1em; vertical-align:middle;" alt="Swift logo">
-- Started learning fairly recently, and *gaining more experience* by the day
-- Understanding the basic concepts
-
 ## What I've Learned/What I Know 🧠
 ### Programming Languages
-<img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/python-icon.png?raw=true" style="height:2em; vertical-align:middle;" alt="Python logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/html-icon.png?raw=true" style="height:2em; vertical-align:middle;" alt="HTML logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/swift-icon.png?raw=true" style="height:2em; vertical-align:middle;" alt="Swift logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/java-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="Java logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/c+-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="C+ logo">
+<img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/python-icon.png?raw=true" style="height:2em; vertical-align:middle;" alt="Python logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/html-icon.png?raw=true" style="height:2em; vertical-align:middle;" alt="HTML logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/java-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="Java logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/c+-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="C+ logo">
 
 ### Comfortable IDEs
 <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/visual-studio-code-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="Visual Studio Code logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/visual-studio-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="Visual Studio logo">&nbsp; <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/xcode-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="Xcode logo">&nbsp;<img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/pycharm-logo.png?raw=true" style="height:2em; vertical-align:middle;" alt="Pycharm logo">
-
-
 
 ## Contacts 🌐
 - Email me here: [aidengithub@gmail.com](mailto:aidengithub@gmail.com)
