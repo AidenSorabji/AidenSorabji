@@ -25,12 +25,3 @@ Currently, I am learning C/C++ as well as Java, but I have quite a bit of experi
 
 ## Contacts 🌐
 - Email me here: [aidengithub@gmail.com](mailto:aidengithub@gmail.com)
-<p align="center" style="width: 100%;">
-    <img align="center" style="width: 100%;" src="https://raw.githubusercontent.com/noblemajo/noblemajo/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="NobleMajo" />
-</p>
-<p align="center" style="width:100%;">
-    <a href="https://github.com/AidenSorabji">
-        <img src="https://github.com/AidenSorabji/AidenSorabji/blob/main/Media/github-button.png" style="height:5em; vertical-align:middle;" alt="Github">
-    </a>
-
-<p align="right"><a href="#"><img src="https://img.shields.io/static/v1?label&message=Go+to+Top&color=f6f6f6&style=flat&logo" alt="Go to Top" /></a></p>
